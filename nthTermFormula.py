@@ -6,4 +6,4 @@ def nthFormula():
     adjust = x - sequenceNumber
     print(f"The formula for your linear sequence is {sequenceNumber}n+{adjust}")
 
-nthFormula()
+
