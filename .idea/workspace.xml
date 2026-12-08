@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="Copied the factorial function from the Math Functions script">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="Copied double factorial function into double factorial script" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,61 +34,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000151533889075" />
-      <entry key="MS500" value="1.108682052690524" />
-      <entry key="S2" value="1.6379438830054673" />
-      <entry key="S5" value="2.4293164702782026" />
-      <entry key="S10" value="4.361541034998895" />
-      <entry key="S30" value="10.543240389934919" />
-      <entry key="S60" value="16.01719782117556" />
-      <entry key="M2" value="21.65443967631017" />
-      <entry key="M5" value="27.74827007367459" />
-      <entry key="M10" value="34.462273760113206" />
-      <entry key="M15" value="40.4836696554499" />
-      <entry key="M30" value="52.17657724097302" />
-      <entry key="H1" value="61.94223731548097" />
-      <entry key="H2" value="68.32628125504213" />
-      <entry key="H4" value="71.98594155285686" />
-      <entry key="D1" value="75.30488960886889" />
-      <entry key="W1" value="75.9000389272248" />
+      <entry key="MS100" value="1.0000000010333672" />
+      <entry key="MS500" value="1.0162468006281464" />
+      <entry key="S2" value="1.5412773915995133" />
+      <entry key="S5" value="2.4190790856898676" />
+      <entry key="S10" value="3.0687464111815133" />
+      <entry key="S30" value="5.141814489520671" />
+      <entry key="S60" value="8.577777274214373" />
+      <entry key="M2" value="14.238000129469281" />
+      <entry key="M5" value="26.602173144479615" />
+      <entry key="M10" value="38.82123910380136" />
+      <entry key="M15" value="47.42534570584997" />
+      <entry key="M30" value="63.014200994875" />
+      <entry key="H1" value="75.97412195645703" />
+      <entry key="H2" value="84.55055427153063" />
+      <entry key="H4" value="89.51406558987843" />
+      <entry key="D1" value="94.04683239658996" />
+      <entry key="W1" value="94.86284646147672" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.821455718984894E-193" />
-      <entry key="S5" value="1.0786772831622878E-77" />
-      <entry key="S10" value="3.2843222788914707E-39" />
-      <entry key="S30" value="1.4864441497478915E-13" />
-      <entry key="S60" value="3.856104491267661E-7" />
-      <entry key="M2" value="6.322082896114664E-4" />
-      <entry key="M5" value="0.06797946474850208" />
-      <entry key="M10" value="0.40616911714233256" />
-      <entry key="M15" value="0.7719321730296231" />
-      <entry key="M30" value="1.503710902686129" />
-      <entry key="H1" value="2.117807608309069" />
-      <entry key="H2" value="2.518815099851789" />
-      <entry key="H4" value="2.7484178764017724" />
-      <entry key="D1" value="2.956453338518004" />
-      <entry key="W1" value="2.9937382352204565" />
+      <entry key="S2" value="2.226435938259402E-254" />
+      <entry key="S5" value="3.45974492891472E-102" />
+      <entry key="S10" value="1.860038958977664E-51" />
+      <entry key="S30" value="1.229817553485471E-17" />
+      <entry key="S60" value="3.5074770614943387E-9" />
+      <entry key="M2" value="6.029526509749849E-5" />
+      <entry key="M5" value="0.026555039385914473" />
+      <entry key="M10" value="0.2538583795753419" />
+      <entry key="M15" value="0.5642898151804282" />
+      <entry key="M30" value="1.2856592637523554" />
+      <entry key="H1" value="1.9582461060284355" />
+      <entry key="H2" value="2.4220698961654747" />
+      <entry key="H4" value="2.695119066755617" />
+      <entry key="D1" value="2.946819675584529" />
+      <entry key="W1" value="2.992342691330789" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9659510679435365" />
-      <entry key="MS500" value="1.1011735354443701" />
-      <entry key="S2" value="1.6353035861815863" />
-      <entry key="S5" value="2.426363353426782" />
-      <entry key="S10" value="4.353065492248125" />
-      <entry key="S30" value="10.523702422065345" />
-      <entry key="S60" value="15.992505178039726" />
-      <entry key="M2" value="21.63337716682726" />
-      <entry key="M5" value="27.801502465084543" />
-      <entry key="M10" value="34.850179152316336" />
-      <entry key="M15" value="41.23433860770338" />
-      <entry key="M30" value="53.65968115470033" />
-      <entry key="H1" value="64.04529910665379" />
-      <entry key="H2" value="70.83623133711079" />
-      <entry key="H4" value="74.72949383868338" />
-      <entry key="D1" value="78.26046607030072" />
-      <entry key="W1" value="78.8936501985503" />
+      <entry key="MS100" value="0.9794202985920365" />
+      <entry key="MS500" value="1.0120067116555311" />
+      <entry key="S2" value="1.5394883612317127" />
+      <entry key="S5" value="2.4178766012408945" />
+      <entry key="S10" value="3.0679593133686613" />
+      <entry key="S30" value="5.14082234996212" />
+      <entry key="S60" value="8.576083808532761" />
+      <entry key="M2" value="14.23461874775775" />
+      <entry key="M5" value="26.62215670185287" />
+      <entry key="M10" value="39.063220075042146" />
+      <entry key="M15" value="47.973769706174856" />
+      <entry key="M30" value="64.28207309925791" />
+      <entry key="H1" value="77.91864716997787" />
+      <entry key="H2" value="86.96405613492921" />
+      <entry key="H4" value="92.2043915457852" />
+      <entry key="D1" value="96.99277438948961" />
+      <entry key="W1" value="97.85506172440937" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -171,7 +169,7 @@
       <workItem from="1796753878717" duration="22000" />
       <workItem from="1796753906854" duration="1171000" />
       <workItem from="1796755104242" duration="2080000" />
-      <workItem from="1796757190933" duration="678000" />
+      <workItem from="1796757190933" duration="1572000" />
     </task>
     <task id="LOCAL-00001" summary="Creation">
       <option name="closed" value="true" />
@@ -229,7 +227,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796757720458</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Created double factorial script">
+      <option name="closed" value="true" />
+      <created>1796758016646</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796758016646</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Copied double factorial function into double factorial script">
+      <option name="closed" value="true" />
+      <created>1796758139363</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796758139363</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -240,7 +254,9 @@
     <MESSAGE value="nth formula calculator" />
     <MESSAGE value="Created factorial.py for factorial" />
     <MESSAGE value="Copied the factorial function from the Math Functions script" />
-    <option name="LAST_COMMIT_MESSAGE" value="Copied the factorial function from the Math Functions script" />
+    <MESSAGE value="Created double factorial script" />
+    <MESSAGE value="Copied double factorial function into double factorial script" />
+    <option name="LAST_COMMIT_MESSAGE" value="Copied double factorial function into double factorial script" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/WeirdCalculator$nthTermFormula.coverage" NAME="nthTermFormula Coverage Results" MODIFIED="1796757118342" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
