@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="nth formula calculator" />
+    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="Copied the factorial function from the Math Functions script">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,61 +36,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000002894866316" />
-      <entry key="MS500" value="1.0512668339437659" />
-      <entry key="S2" value="1.95889604834292" />
-      <entry key="S5" value="3.5980295270345253" />
-      <entry key="S10" value="4.875103093305302" />
-      <entry key="S30" value="6.164674943708458" />
-      <entry key="S60" value="6.5637904249432575" />
-      <entry key="M2" value="6.785966448270723" />
-      <entry key="M5" value="7.86118727091256" />
-      <entry key="M10" value="12.9112858455113" />
-      <entry key="M15" value="18.37191416475397" />
-      <entry key="M30" value="29.200781706523827" />
-      <entry key="H1" value="38.19639357235703" />
-      <entry key="H2" value="44.03223475391843" />
-      <entry key="H4" value="47.36147878916313" />
-      <entry key="D1" value="50.37088422563247" />
-      <entry key="W1" value="50.90955388707953" />
+      <entry key="MS100" value="1.0000151533889075" />
+      <entry key="MS500" value="1.108682052690524" />
+      <entry key="S2" value="1.6379438830054673" />
+      <entry key="S5" value="2.4293164702782026" />
+      <entry key="S10" value="4.361541034998895" />
+      <entry key="S30" value="10.543240389934919" />
+      <entry key="S60" value="16.01719782117556" />
+      <entry key="M2" value="21.65443967631017" />
+      <entry key="M5" value="27.74827007367459" />
+      <entry key="M10" value="34.462273760113206" />
+      <entry key="M15" value="40.4836696554499" />
+      <entry key="M30" value="52.17657724097302" />
+      <entry key="H1" value="61.94223731548097" />
+      <entry key="H2" value="68.32628125504213" />
+      <entry key="H4" value="71.98594155285686" />
+      <entry key="D1" value="75.30488960886889" />
+      <entry key="W1" value="75.9000389272248" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.593572791856997E-173" />
-      <entry key="S5" value="1.3416780725688412E-69" />
-      <entry key="S10" value="3.66289239886847E-35" />
-      <entry key="S30" value="3.32104475021463E-12" />
-      <entry key="S60" value="1.8226860072840518E-6" />
-      <entry key="M2" value="0.0013744904255323103" />
-      <entry key="M5" value="0.09274496761424379" />
-      <entry key="M10" value="0.4744202363568201" />
-      <entry key="M15" value="0.8561502998785077" />
-      <entry key="M30" value="1.5836156468285676" />
-      <entry key="H1" value="2.173347750440856" />
-      <entry key="H2" value="2.55162969123124" />
-      <entry key="H4" value="2.766262848281977" />
-      <entry key="D1" value="2.95964400219703" />
-      <entry key="W1" value="2.994199579351595" />
+      <entry key="S2" value="3.821455718984894E-193" />
+      <entry key="S5" value="1.0786772831622878E-77" />
+      <entry key="S10" value="3.2843222788914707E-39" />
+      <entry key="S30" value="1.4864441497478915E-13" />
+      <entry key="S60" value="3.856104491267661E-7" />
+      <entry key="M2" value="6.322082896114664E-4" />
+      <entry key="M5" value="0.06797946474850208" />
+      <entry key="M10" value="0.40616911714233256" />
+      <entry key="M15" value="0.7719321730296231" />
+      <entry key="M30" value="1.503710902686129" />
+      <entry key="H1" value="2.117807608309069" />
+      <entry key="H2" value="2.518815099851789" />
+      <entry key="H4" value="2.7484178764017724" />
+      <entry key="D1" value="2.956453338518004" />
+      <entry key="W1" value="2.9937382352204565" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9265883301252278" />
-      <entry key="MS500" value="1.0353593642347159" />
-      <entry key="S2" value="1.9514848791970056" />
-      <entry key="S5" value="3.5925743385622897" />
-      <entry key="S10" value="4.871398563016921" />
-      <entry key="S30" value="6.163110089634825" />
-      <entry key="S60" value="6.5629586043241" />
-      <entry key="M2" value="6.786876322805438" />
-      <entry key="M5" value="7.950656523624074" />
-      <entry key="M10" value="13.37253937036443" />
-      <entry key="M15" value="19.20987167430748" />
-      <entry key="M30" value="30.76536434435733" />
-      <entry key="H1" value="40.355936895557804" />
-      <entry key="H2" value="46.57554640452259" />
-      <entry key="H4" value="50.12317529614248" />
-      <entry key="D1" value="53.32970548999877" />
-      <entry key="W1" value="53.903634351009195" />
+      <entry key="MS100" value="0.9659510679435365" />
+      <entry key="MS500" value="1.1011735354443701" />
+      <entry key="S2" value="1.6353035861815863" />
+      <entry key="S5" value="2.426363353426782" />
+      <entry key="S10" value="4.353065492248125" />
+      <entry key="S30" value="10.523702422065345" />
+      <entry key="S60" value="15.992505178039726" />
+      <entry key="M2" value="21.63337716682726" />
+      <entry key="M5" value="27.801502465084543" />
+      <entry key="M10" value="34.850179152316336" />
+      <entry key="M15" value="41.23433860770338" />
+      <entry key="M30" value="53.65968115470033" />
+      <entry key="H1" value="64.04529910665379" />
+      <entry key="H2" value="70.83623133711079" />
+      <entry key="H4" value="74.72949383868338" />
+      <entry key="D1" value="78.26046607030072" />
+      <entry key="W1" value="78.8936501985503" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,24 +102,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.encoder.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.nthTermFormula.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/henry/PycharmProjects/WeirdCalculator&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.encoder.executor": "Debug",
+    "Python.nthTermFormula.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/home/henry/PycharmProjects/WeirdCalculator",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -168,6 +171,7 @@
       <workItem from="1796753878717" duration="22000" />
       <workItem from="1796753906854" duration="1171000" />
       <workItem from="1796755104242" duration="2080000" />
+      <workItem from="1796757190933" duration="678000" />
     </task>
     <task id="LOCAL-00001" summary="Creation">
       <option name="closed" value="true" />
@@ -185,7 +189,47 @@
       <option name="project" value="LOCAL" />
       <updated>1796754966855</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="nth formula calculator">
+      <option name="closed" value="true" />
+      <created>1796757243853</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796757243853</updated>
+    </task>
+    <task id="LOCAL-00004" summary="nth formula calculator">
+      <option name="closed" value="true" />
+      <created>1796757302747</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796757302747</updated>
+    </task>
+    <task id="LOCAL-00005" summary="nth formula calculator">
+      <option name="closed" value="true" />
+      <created>1796757481095</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796757481095</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Created factorial.py for factorial">
+      <option name="closed" value="true" />
+      <created>1796757598342</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796757598342</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Copied the factorial function from the Math Functions script">
+      <option name="closed" value="true" />
+      <created>1796757720458</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796757720458</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -194,7 +238,9 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Creation" />
     <MESSAGE value="nth formula calculator" />
-    <option name="LAST_COMMIT_MESSAGE" value="nth formula calculator" />
+    <MESSAGE value="Created factorial.py for factorial" />
+    <MESSAGE value="Copied the factorial function from the Math Functions script" />
+    <option name="LAST_COMMIT_MESSAGE" value="Copied the factorial function from the Math Functions script" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/WeirdCalculator$nthTermFormula.coverage" NAME="nthTermFormula Coverage Results" MODIFIED="1796757118342" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
