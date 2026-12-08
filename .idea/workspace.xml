@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="Copied double factorial function into double factorial script" />
+    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="Copied fibbonaci calculator from math functions">
+      <change beforePath="$PROJECT_DIR$/fibbonaciCalculator.py" beforeDir="false" afterPath="$PROJECT_DIR$/fibbonaciCalculator.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,61 +36,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000010333672" />
-      <entry key="MS500" value="1.0162468006281464" />
-      <entry key="S2" value="1.5412773915995133" />
-      <entry key="S5" value="2.4190790856898676" />
-      <entry key="S10" value="3.0687464111815133" />
-      <entry key="S30" value="5.141814489520671" />
-      <entry key="S60" value="8.577777274214373" />
-      <entry key="M2" value="14.238000129469281" />
-      <entry key="M5" value="26.602173144479615" />
-      <entry key="M10" value="38.82123910380136" />
-      <entry key="M15" value="47.42534570584997" />
-      <entry key="M30" value="63.014200994875" />
-      <entry key="H1" value="75.97412195645703" />
-      <entry key="H2" value="84.55055427153063" />
-      <entry key="H4" value="89.51406558987843" />
-      <entry key="D1" value="94.04683239658996" />
-      <entry key="W1" value="94.86284646147672" />
+      <entry key="MS100" value="1.0000906633570426" />
+      <entry key="MS500" value="1.1913112277484619" />
+      <entry key="S2" value="2.3250245432323764" />
+      <entry key="S5" value="3.853872942534205" />
+      <entry key="S10" value="5.59301116219748" />
+      <entry key="S30" value="8.695974980615087" />
+      <entry key="S60" value="10.113485091730832" />
+      <entry key="M2" value="11.1006893406638" />
+      <entry key="M5" value="15.425210421438788" />
+      <entry key="M10" value="26.55084888869253" />
+      <entry key="M15" value="36.752242759595646" />
+      <entry key="M30" value="57.58382827676589" />
+      <entry key="H1" value="76.63274069237467" />
+      <entry key="H2" value="89.98850661089938" />
+      <entry key="H4" value="97.97120498291314" />
+      <entry key="D1" value="105.41610017517483" />
+      <entry key="W1" value="106.77170084725566" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.226435938259402E-254" />
-      <entry key="S5" value="3.45974492891472E-102" />
-      <entry key="S10" value="1.860038958977664E-51" />
-      <entry key="S30" value="1.229817553485471E-17" />
-      <entry key="S60" value="3.5074770614943387E-9" />
-      <entry key="M2" value="6.029526509749849E-5" />
-      <entry key="M5" value="0.026555039385914473" />
-      <entry key="M10" value="0.2538583795753419" />
-      <entry key="M15" value="0.5642898151804282" />
-      <entry key="M30" value="1.2856592637523554" />
-      <entry key="H1" value="1.9582461060284355" />
-      <entry key="H2" value="2.4220698961654747" />
-      <entry key="H4" value="2.695119066755617" />
-      <entry key="D1" value="2.946819675584529" />
-      <entry key="W1" value="2.992342691330789" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.4484103818815961E-152" />
+      <entry key="S10" value="1.2034992238807605E-76" />
+      <entry key="S30" value="4.937213928084891E-26" />
+      <entry key="S60" value="2.2223654078098294E-13" />
+      <entry key="M2" value="4.79947267493626E-7" />
+      <entry key="M5" value="0.0038415905615132003" />
+      <entry key="M10" value="0.09655473282102676" />
+      <entry key="M15" value="0.29622628157751774" />
+      <entry key="M30" value="0.9315079614385783" />
+      <entry key="H1" value="1.6668542067352825" />
+      <entry key="H2" value="2.234610544656916" />
+      <entry key="H4" value="2.5887227624781355" />
+      <entry key="D1" value="2.927104036375182" />
+      <entry key="W1" value="2.9894744264916024" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9794202985920365" />
-      <entry key="MS500" value="1.0120067116555311" />
-      <entry key="S2" value="1.5394883612317127" />
-      <entry key="S5" value="2.4178766012408945" />
-      <entry key="S10" value="3.0679593133686613" />
-      <entry key="S30" value="5.14082234996212" />
-      <entry key="S60" value="8.576083808532761" />
-      <entry key="M2" value="14.23461874775775" />
-      <entry key="M5" value="26.62215670185287" />
-      <entry key="M10" value="39.063220075042146" />
-      <entry key="M15" value="47.973769706174856" />
-      <entry key="M30" value="64.28207309925791" />
-      <entry key="H1" value="77.91864716997787" />
-      <entry key="H2" value="86.96405613492921" />
-      <entry key="H4" value="92.2043915457852" />
-      <entry key="D1" value="96.99277438948961" />
-      <entry key="W1" value="97.85506172440937" />
+      <entry key="MS100" value="0.9795090947454184" />
+      <entry key="MS500" value="1.186318141350803" />
+      <entry key="S2" value="2.3218459479750493" />
+      <entry key="S5" value="3.8129929579654767" />
+      <entry key="S10" value="5.47303793749498" />
+      <entry key="S30" value="8.560211231696119" />
+      <entry key="S60" value="10.02096881749046" />
+      <entry key="M2" value="11.046628638072505" />
+      <entry key="M5" value="15.404371800693056" />
+      <entry key="M10" value="26.63064572041427" />
+      <entry key="M15" value="37.03189475128614" />
+      <entry key="M30" value="58.49828297746026" />
+      <entry key="H1" value="78.28582195556501" />
+      <entry key="H2" value="92.21416265618042" />
+      <entry key="H4" value="100.55479837126438" />
+      <entry key="D1" value="108.34224472562356" />
+      <entry key="W1" value="109.76103544011701" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -169,7 +171,7 @@
       <workItem from="1796753878717" duration="22000" />
       <workItem from="1796753906854" duration="1171000" />
       <workItem from="1796755104242" duration="2080000" />
-      <workItem from="1796757190933" duration="1572000" />
+      <workItem from="1796757190933" duration="1830000" />
     </task>
     <task id="LOCAL-00001" summary="Creation">
       <option name="closed" value="true" />
@@ -243,7 +245,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796758139363</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Created Fibbonaci Calculator script">
+      <option name="closed" value="true" />
+      <created>1796758944852</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796758944852</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Copied fibbonaci calculator from math functions">
+      <option name="closed" value="true" />
+      <created>1796758968553</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796758968553</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -256,7 +274,9 @@
     <MESSAGE value="Copied the factorial function from the Math Functions script" />
     <MESSAGE value="Created double factorial script" />
     <MESSAGE value="Copied double factorial function into double factorial script" />
-    <option name="LAST_COMMIT_MESSAGE" value="Copied double factorial function into double factorial script" />
+    <MESSAGE value="Created Fibbonaci Calculator script" />
+    <MESSAGE value="Copied fibbonaci calculator from math functions" />
+    <option name="LAST_COMMIT_MESSAGE" value="Copied fibbonaci calculator from math functions" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/WeirdCalculator$nthTermFormula.coverage" NAME="nthTermFormula Coverage Results" MODIFIED="1796757118342" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

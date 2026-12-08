@@ -13,4 +13,4 @@ def fibbonaciCalculator(n):
             k = x
             c += 1
 
-    print(f'The {n} th Fibbonaci number is {x}')
+    print(f'The {n}th Fibbonaci number is {x}')
