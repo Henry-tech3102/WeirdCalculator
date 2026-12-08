@@ -1,9 +1,9 @@
-def nthFormula(n):
-    formula = ""
+def nthFormula():
     x = int(input("First Number: "))
     y = int(input("Second Number: "))
 
-    sequenceNumber = x - y
+    sequenceNumber = y - x
     adjust = x - sequenceNumber
+    print(f"The formula for your linear sequence is {sequenceNumber}n+{adjust}")
 
-    formula = f"{sequenceNumber} + {adjust}"
+nthFormula()
