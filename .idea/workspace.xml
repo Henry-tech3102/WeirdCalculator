@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="Copied fibbonaci calculator from math functions">
-      <change beforePath="$PROJECT_DIR$/fibbonaciCalculator.py" beforeDir="false" afterPath="$PROJECT_DIR$/fibbonaciCalculator.py" afterDir="false" />
+    <list default="true" id="44540c8d-35bf-49fc-a2cf-8b867758ae64" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,61 +36,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000906633570426" />
-      <entry key="MS500" value="1.1913112277484619" />
-      <entry key="S2" value="2.3250245432323764" />
-      <entry key="S5" value="3.853872942534205" />
-      <entry key="S10" value="5.59301116219748" />
-      <entry key="S30" value="8.695974980615087" />
-      <entry key="S60" value="10.113485091730832" />
-      <entry key="M2" value="11.1006893406638" />
-      <entry key="M5" value="15.425210421438788" />
-      <entry key="M10" value="26.55084888869253" />
-      <entry key="M15" value="36.752242759595646" />
-      <entry key="M30" value="57.58382827676589" />
-      <entry key="H1" value="76.63274069237467" />
-      <entry key="H2" value="89.98850661089938" />
-      <entry key="H4" value="97.97120498291314" />
-      <entry key="D1" value="105.41610017517483" />
-      <entry key="W1" value="106.77170084725566" />
+      <entry key="MS100" value="1.0000068049892215" />
+      <entry key="MS500" value="1.1548335279295485" />
+      <entry key="S2" value="2.6832926286323207" />
+      <entry key="S5" value="5.1570542520658655" />
+      <entry key="S10" value="7.5825531208345165" />
+      <entry key="S30" value="10.703814345824918" />
+      <entry key="S60" value="12.540855081467454" />
+      <entry key="M2" value="15.476590410427365" />
+      <entry key="M5" value="22.03146436064089" />
+      <entry key="M10" value="33.48087104062813" />
+      <entry key="M15" value="43.95785650775109" />
+      <entry key="M30" value="65.88172627852492" />
+      <entry key="H1" value="86.4461195462068" />
+      <entry key="H2" value="101.09990196881202" />
+      <entry key="H4" value="109.93825230883247" />
+      <entry key="D1" value="118.23012066106202" />
+      <entry key="W1" value="119.74477226042774" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.4484103818815961E-152" />
-      <entry key="S10" value="1.2034992238807605E-76" />
-      <entry key="S30" value="4.937213928084891E-26" />
-      <entry key="S60" value="2.2223654078098294E-13" />
-      <entry key="M2" value="4.79947267493626E-7" />
-      <entry key="M5" value="0.0038415905615132003" />
-      <entry key="M10" value="0.09655473282102676" />
-      <entry key="M15" value="0.29622628157751774" />
-      <entry key="M30" value="0.9315079614385783" />
-      <entry key="H1" value="1.6668542067352825" />
-      <entry key="H2" value="2.234610544656916" />
-      <entry key="H4" value="2.5887227624781355" />
-      <entry key="D1" value="2.927104036375182" />
-      <entry key="W1" value="2.9894744264916024" />
+      <entry key="S5" value="9.481161121640048E-166" />
+      <entry key="S10" value="3.0791494152833857E-83" />
+      <entry key="S30" value="3.134321885248795E-28" />
+      <entry key="S60" value="1.7707053247345565E-14" />
+      <entry key="M2" value="1.3547493017372103E-7" />
+      <entry key="M5" value="0.002316206311237173" />
+      <entry key="M10" value="0.07497330377938319" />
+      <entry key="M15" value="0.25025281729798277" />
+      <entry key="M30" value="0.856178396376671" />
+      <entry key="H1" value="1.598035646000095" />
+      <entry key="H2" value="2.1879947083239824" />
+      <entry key="H4" value="2.561579000036259" />
+      <entry key="D1" value="2.921966240229698" />
+      <entry key="W1" value="2.988724251740701" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9795090947454184" />
-      <entry key="MS500" value="1.186318141350803" />
-      <entry key="S2" value="2.3218459479750493" />
-      <entry key="S5" value="3.8129929579654767" />
-      <entry key="S10" value="5.47303793749498" />
-      <entry key="S30" value="8.560211231696119" />
-      <entry key="S60" value="10.02096881749046" />
-      <entry key="M2" value="11.046628638072505" />
-      <entry key="M5" value="15.404371800693056" />
-      <entry key="M10" value="26.63064572041427" />
-      <entry key="M15" value="37.03189475128614" />
-      <entry key="M30" value="58.49828297746026" />
-      <entry key="H1" value="78.28582195556501" />
-      <entry key="H2" value="92.21416265618042" />
-      <entry key="H4" value="100.55479837126438" />
-      <entry key="D1" value="108.34224472562356" />
-      <entry key="W1" value="109.76103544011701" />
+      <entry key="MS100" value="0.9726609336240274" />
+      <entry key="MS500" value="1.102781412158121" />
+      <entry key="S2" value="2.522917713663124" />
+      <entry key="S5" value="5.047009270602647" />
+      <entry key="S10" value="7.516274184272117" />
+      <entry key="S30" value="10.67783072124667" />
+      <entry key="S60" value="12.52050145357318" />
+      <entry key="M2" value="15.454730455469292" />
+      <entry key="M5" value="22.01623337480915" />
+      <entry key="M10" value="33.541494204459816" />
+      <entry key="M15" value="44.193214395108484" />
+      <entry key="M30" value="66.72178352159027" />
+      <entry key="H1" value="88.03072727831633" />
+      <entry key="H2" value="103.27901714123895" />
+      <entry key="H4" value="112.49469979294874" />
+      <entry key="D1" value="121.15111977753239" />
+      <entry key="W1" value="122.73335538189119" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -102,25 +102,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.encoder.executor": "Debug",
-    "Python.nthTermFormula.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/henry/PycharmProjects/WeirdCalculator",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.encoder.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.nthTermFormula.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/henry/PycharmProjects/WeirdCalculator&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -171,7 +171,7 @@
       <workItem from="1796753878717" duration="22000" />
       <workItem from="1796753906854" duration="1171000" />
       <workItem from="1796755104242" duration="2080000" />
-      <workItem from="1796757190933" duration="1830000" />
+      <workItem from="1796757190933" duration="4063000" />
     </task>
     <task id="LOCAL-00001" summary="Creation">
       <option name="closed" value="true" />
@@ -261,7 +261,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796758968553</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Removed unnecessary whitespace from fibbonaci calculator">
+      <option name="closed" value="true" />
+      <created>1796759184391</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796759184391</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -276,7 +284,8 @@
     <MESSAGE value="Copied double factorial function into double factorial script" />
     <MESSAGE value="Created Fibbonaci Calculator script" />
     <MESSAGE value="Copied fibbonaci calculator from math functions" />
-    <option name="LAST_COMMIT_MESSAGE" value="Copied fibbonaci calculator from math functions" />
+    <MESSAGE value="Removed unnecessary whitespace from fibbonaci calculator" />
+    <option name="LAST_COMMIT_MESSAGE" value="Removed unnecessary whitespace from fibbonaci calculator" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/WeirdCalculator$nthTermFormula.coverage" NAME="nthTermFormula Coverage Results" MODIFIED="1796757118342" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
